@@ -83,6 +83,14 @@
             android:stopWithTask="false" />
 
         <receiver
+            android:name=".monitor.BudsReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
             android:name=".monitor.BootReceiver"
             android:enabled="true"
             android:exported="true">
